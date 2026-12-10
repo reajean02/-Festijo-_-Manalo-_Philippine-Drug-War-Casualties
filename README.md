@@ -5,10 +5,10 @@
 Each pair must include a `README.md` file inside their folder. Use this format:
 
 ## 1. Group Information
-- **Group Name:**
-- **Members:**
-- **Topic:**
-- **Video Link:**
+- **Group Name:** David & Goliath 😂
+- **Members:** Festijo, John Ryan C. | Manalo, Rea Jean A.
+- **Assigned Theme:** Historical Events
+- **Topic:** Philippine Drug War Casualties
 
 ## 2. Dataset
 - **Dataset Title:**
