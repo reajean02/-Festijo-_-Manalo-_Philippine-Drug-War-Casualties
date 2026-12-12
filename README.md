@@ -4,8 +4,7 @@
 - **Group Name:** David & Goliath 😂
 - **Members:** Festijo, John Ryan C. | Manalo, Rea Jean A.
 - **Topic:** Philippine Drug War Casualties
-- **Video Link:** `PASTE YOUR YOUTUBE (UNLISTED) OR GOOGLE DRIVE LINK HERE`  ← required, no link means no grade for the video and testing sections
-
+- **Video Link:** `PASTE YOUR YOUTUBE (UNLISTED) OR GOOGLE DRIVE LINK HERE` 
 ## 2. Dataset
 - **Dataset Title:** Philippine Drug War Casualties
 - **Source (URL or reference):** https://www.kaggle.com/datasets/sakinak/philippine-drug-war-casualties/data
