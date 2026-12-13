@@ -9,7 +9,7 @@
 |:---|:---|
 | **Members** | Festijo, John Ryan C. <br> Manalo, Rea Jean A. |
 | **Topic** | Philippine Drug War Casualties |
-| **Video Link** | `PASTE YOUR YOUTUBE (UNLISTED) OR GOOGLE DRIVE LINK HERE` |
+| **Video Link** | [YOUTUBE (UNLISTED) LINK HERE](https://youtu.be/lDS5mi0P7LA) |
 
 ---
 
